@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VietCraft Hub Demo Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <nav class="nav wrap">
+        <a class="brand" href="#top">VietCraft Hub</a>
+        <button class="menu-btn" id="menuBtn" aria-label="toggle menu">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#regions">By Region</a></li>
+          <li><a href="#stories">Artisan Stories</a></li>
+          <li><a href="#corporate">Corporate Gifts</a></li>
+          <li><a href="#support">Support</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero wrap">
+        <div class="hero-text reveal">
+          <p class="chip">Premium Cultural Bridge</p>
+          <h1>Authentic Vietnamese Handicrafts, Beautifully Curated</h1>
+          <p>
+            A real demo storefront: browse products, see artisan stories, explore seasonal campaigns,
+            and trust signals exactly like a modern e-commerce experience.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#shop">Shop Now</a>
+            <a class="btn ghost" href="#stories">Discover the Story</a>
+          </div>
+        </div>
+        <div class="hero-grid reveal delay-1">
+          <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=80" alt="Vietnamese pottery art" />
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80" alt="Handwoven craft" />
+          <img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=900&q=80" alt="Craft gift box" />
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="Traditional silk style" />
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="shop" class="section wrap">
+        <div class="title reveal">
+          <p>Featured Collection</p>
+          <h2>Shop by Craft Type</h2>
+        </div>
+        <div class="filters reveal">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="ceramic">Ceramics</button>
+          <button class="filter" data-filter="textile">Textile</button>
+          <button class="filter" data-filter="bamboo">Bamboo & Rattan</button>
+        </div>
+        <div class="products" id="products">
+          <article class="product reveal" data-type="ceramic">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1000&q=80" alt="Bat Trang tea set" />
+            <div>
+              <h3>Bat Trang Lotus Tea Set</h3>
+              <p>Hand-glazed ceramics from Bat Trang village.</p>
+              <strong>$68</strong>
+            </div>
+          </article>
+          <article class="product reveal" data-type="textile">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&q=80" alt="Van Phuc silk scarf" />
+            <div>
+              <h3>Van Phuc Silk Scarf</h3>
+              <p>Soft woven silk with premium gift packaging.</p>
+              <strong>$54</strong>
+            </div>
+          </article>
+          <article class="product reveal" data-type="bamboo">
+            <img src="https://images.unsplash.com/photo-1600369672770-985fd300a37f?auto=format&fit=crop&w=1000&q=80" alt="Bamboo storage baskets" />
+            <div>
+              <h3>Bamboo Heritage Basket Set</h3>
+              <p>Eco-friendly handcrafted storage and decor.</p>
+              <strong>$35</strong>
+            </div>
+          </article>
+          <article class="product reveal" data-type="ceramic">
+            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=80" alt="Ceramic vase" />
+            <div>
+              <h3>Premium Ceramic Vase</h3>
+              <p>Statement decorative vase for premium gifting.</p>
+              <strong>$110</strong>
+            </div>
+          </article>
+          <article class="product reveal" data-type="textile">
+            <img src="https://images.unsplash.com/photo-1595348020949-87cdfbb44174?auto=format&fit=crop&w=1000&q=80" alt="Embroidered textile bag" />
+            <div>
+              <h3>Hand-embroidered Tote</h3>
+              <p>Daily lifestyle piece with artisan pattern motifs.</p>
+              <strong>$29</strong>
+            </div>
+          </article>
+          <article class="product reveal" data-type="bamboo">
+            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1000&q=80" alt="Rattan tray" />
+            <div>
+              <h3>Rattan Serving Tray</h3>
+              <p>Traditional weaving suitable for modern homes.</p>
+              <strong>$26</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="regions" class="section alt">
+        <div class="wrap">
+          <div class="title reveal">
+            <p>Shop by Region</p>
+            <h2>Craft Villages Across Vietnam</h2>
+          </div>
+          <div class="regions">
+            <article class="region reveal">
+              <img src="https://images.unsplash.com/photo-1494587351196-bbf5f29cff42?auto=format&fit=crop&w=1000&q=80" alt="Northern Vietnam" />
+              <h3>North</h3>
+              <p>Bat Trang ceramics, Van Phuc silk, lacquerware.</p>
+            </article>
+            <article class="region reveal delay-1">
+              <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1000&q=80" alt="Central Vietnam" />
+              <h3>Central</h3>
+              <p>Wood carving, conical hats, woven grass crafts.</p>
+            </article>
+            <article class="region reveal delay-2">
+              <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=80" alt="Southern Vietnam" />
+              <h3>South</h3>
+              <p>Coconut crafts, bamboo decor, modern gift sets.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="stories" class="section wrap">
+        <div class="title reveal">
+          <p>Storytelling Experience</p>
+          <h2>Featured Artisan Stories</h2>
+        </div>
+        <div class="stories">
+          <article class="story reveal">
+            <img src="https://images.unsplash.com/photo-1556157382-97eda2f9e2bf?auto=format&fit=crop&w=1200&q=80" alt="Artisan making pottery" />
+            <div>
+              <h3>Nguyen Thi Lan — Bat Trang Potter</h3>
+              <p>“Every cup carries patience, fire, and family tradition.”</p>
+            </div>
+          </article>
+          <article class="story reveal delay-1">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" alt="Textile artisan" />
+            <div>
+              <h3>Tran Minh Chau — Silk Weaver</h3>
+              <p>From handloom to premium gift scarves for global buyers.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="corporate" class="section alt">
+        <div class="wrap corp reveal">
+          <div>
+            <p>Corporate Gifting</p>
+            <h2>B2B Gift Box Demo</h2>
+            <ul>
+              <li>Custom logo sleeves & calligraphy cards</li>
+              <li>Tiered pricing discount for 50+ units</li>
+              <li>Safe packaging for fragile ceramics</li>
+              <li>CSR-aligned artisan impact report</li>
+            </ul>
+          </div>
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=80" alt="Corporate gift packaging" />
+        </div>
+      </section>
+
+      <section id="support" class="section wrap">
+        <div class="title reveal">
+          <p>Trust & Support</p>
+          <h2>Transparent Shopping Experience</h2>
+        </div>
+        <div class="trust-grid">
+          <article class="trust reveal"><h3>✔ Verified Artisan Badge</h3><p>Every product page includes maker identity and craft village.</p></article>
+          <article class="trust reveal delay-1"><h3>✔ Secure Payment</h3><p>Payment gateway badges and encrypted checkout flow.</p></article>
+          <article class="trust reveal delay-2"><h3>✔ Return & Refund Policy</h3><p>Clear policy for damaged and fragile product handling.</p></article>
+          <article class="trust reveal delay-3"><h3>✔ Live Support</h3><p>Customer portal with order tracking and care instructions.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap foot-inner">
+        <p>© VietCraft Hub Demo Website</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
